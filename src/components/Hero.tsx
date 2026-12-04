@@ -40,7 +40,15 @@ export default function Hero() {
                 download
                 className="inline-flex items-center justify-center px-8 py-3 rounded-full border border-border bg-card hover:border-accent/50 text-foreground font-medium transition-colors"
               >
-                دانلود رزومه
+                دانلود رزومه (انگلیسی)
+              </a>
+
+              <a
+                href="/resume-farsi.pdf"
+                download
+                className="inline-flex items-center justify-center px-8 py-3 rounded-full border border-border bg-card hover:border-accent/50 text-foreground font-medium transition-colors"
+              >
+                دانلود رزومه (فارسی)
               </a>
             </div>
 
