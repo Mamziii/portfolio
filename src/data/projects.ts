@@ -18,7 +18,7 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  // ========== پروژه‌های حرفه‌ای ==========
+  // ========== professional projects ==========
   {
     id: 1,
     title: "فروشگاه پوشاک مردانه (MenShop)",
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     ],
   },
 
-  // ========== پروژه‌های ساده‌تر ==========
+  // ========== simple projects ==========
   {
     id: 3,
     title: "منوی کافه‌شاپ و فست‌فود",

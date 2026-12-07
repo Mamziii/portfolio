@@ -93,7 +93,7 @@ export default function Hero() {
           </div>
 
           {/* عکس پروفایل */}
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96">
               <img
                 src="/me/me.JPG"

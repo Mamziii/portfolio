@@ -56,7 +56,7 @@ export default function ProjectDetail() {
             {project.description}
           </p>
 
-          {/* دکمه‌ها */}
+          {/* btns */}
           <div className="flex flex-wrap gap-4">
             <a
               href={project.github}
@@ -85,7 +85,7 @@ export default function ProjectDetail() {
 
       {/* Content */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12">
-        {/* درباره پروژه */}
+        {/* details of projects */}
         <div className="mb-10">
           <h2 className="text-xl font-semibold text-foreground mb-4">
             درباره پروژه
@@ -95,7 +95,7 @@ export default function ProjectDetail() {
           </p>
         </div>
 
-        {/* ویژگی‌ها */}
+        {/* features of projects */}
         {project.features && project.features.length > 0 && (
           <div className="mb-10">
             <h2 className="text-xl font-semibold text-foreground mb-4">
@@ -112,7 +112,7 @@ export default function ProjectDetail() {
           </div>
         )}
 
-        {/* تکنولوژی‌ها */}
+        {/* techs of projects */}
         <div className="mb-12">
           <h2 className="text-xl font-semibold text-foreground mb-4">
             تکنولوژی‌ها
@@ -129,7 +129,7 @@ export default function ProjectDetail() {
           </div>
         </div>
 
-        {/* ========== گالری عکس‌ها (آخر از همه) ========== */}
+        {/* photos of projects */}
         {project.images && project.images.length > 0 ? (
           <div>
             <h2 className="text-xl font-semibold text-foreground mb-6">
@@ -166,7 +166,7 @@ export default function ProjectDetail() {
       {/* Lightbox */}
       {lightboxImage && (
         <div
-          className="fixed inset-0 z-[100] bg-black/90 flex items-center justify-center p-4"
+          className="fixed inset-0 z-100 bg-black/90 flex items-center justify-center p-4"
           onClick={() => setLightboxImage(null)}
         >
           <button

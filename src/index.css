@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Light Mode (پیش‌فرض) */
+  /* Light Mode */
   --color-background: #fafafa;
   --color-foreground: #1c1917;
   --color-muted: #78716c;

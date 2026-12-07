@@ -17,16 +17,16 @@ export default function Header() {
   const { theme, toggleTheme } = useTheme();
   const location = useLocation();
 
-  // اسکرول و تشخیص سکشن فعال
+  // // Scroll and active section detection
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 10);
 
-      // فقط در صفحه اصلی سکشن‌ها رو چک کن
+      // // Check sections only on the home page
       if (location.pathname !== "/") return;
 
       const sections = navLinks.map((link) => link.id);
-      const scrollPosition = window.scrollY + 120; // فاصله از هدر
+      const scrollPosition = window.scrollY + 120; // distance from header
 
       for (let i = sections.length - 1; i >= 0; i--) {
         const section = document.getElementById(sections[i]);
@@ -40,12 +40,12 @@ export default function Header() {
     };
 
     window.addEventListener("scroll", handleScroll);
-    handleScroll(); // اول بار هم چک کن
+    handleScroll(); // check bar first
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, [location.pathname]);
 
-  // اسکرول به سکشن وقتی hash داریم
+  //// Scroll to section when hash is present
   useEffect(() => {
     if (location.hash) {
       const id = location.hash.replace("#", "");
@@ -59,7 +59,7 @@ export default function Header() {
     }
   }, [location]);
 
-  // قفل اسکرول وقتی سایدبار بازه
+  // Lock scrolling when the sidebar is open
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = "hidden";
@@ -71,7 +71,7 @@ export default function Header() {
     };
   }, [isOpen]);
 
-  // با تغییر مسیر، منو رو ببند
+  // // Close the menu on route change
   useEffect(() => {
     setIsOpen(false);
   }, [location.pathname, location.hash]);
@@ -162,7 +162,7 @@ export default function Header() {
 
       {/* Overlay */}
       <div
-        className={`fixed inset-0 z-[60] bg-black/50 backdrop-blur-sm transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 z-60 bg-black/50 backdrop-blur-sm transition-opacity duration-300 md:hidden ${
           isOpen ? "opacity-100 visible" : "opacity-0 invisible"
         }`}
         onClick={() => setIsOpen(false)}
@@ -170,7 +170,7 @@ export default function Header() {
 
       {/* Sidebar */}
       <aside
-        className={`fixed top-0 right-0 z-[70] h-full w-72 max-w-[85vw] bg-background border-l border-border shadow-2xl transition-transform duration-300 ease-out md:hidden ${
+        className={`fixed top-0 right-0 z-70 h-full w-72 max-w-[85vw] bg-background border-l border-border shadow-2xl transition-transform duration-300 ease-out md:hidden ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >

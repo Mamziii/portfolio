@@ -60,7 +60,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </div>
 
-        {/* لینک‌ها */}
+        {/* links */}
         <div className="flex items-center gap-5">
           <a
             href={project.github}
