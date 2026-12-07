@@ -219,6 +219,34 @@ export const projects: Project[] = [
       { src: "/taskly/homemobile.jpeg", title: "صفحه اصلی (موبایل)" },
     ],
   },
+  {
+    id: 6,
+    title: "Quiz",
+    description:
+      "یک اپلیکیشن آزمون آنلاین ساده با ۲۰ سؤال و محاسبه امتیاز نهایی.",
+    longDescription:
+      "Quiz یک اپلیکیشن ساده و تعاملی برای پاسخ‌گویی به سؤالات چهارگزینه‌ای است. کاربر می‌تواند به ۲۰ سؤال پاسخ دهد و در پایان، امتیاز و نتیجه نهایی خود را مشاهده کند. این پروژه با هدف ایجاد یک تجربه کاربری ساده و روان طراحی شده است.",
+    techs: ["React", "TypeScript", "Vite"],
+    github: "https://github.com/Mamziii/quiz",
+    demo: "https://quiz-me-e15a.vercel.app/",
+    type: "simple",
+    features: [
+      "شامل ۲۰ سؤال آزمون",
+      "امکان انتخاب پاسخ برای هر سؤال",
+      "محاسبه خودکار امتیاز",
+      "نمایش نتیجه نهایی پس از اتمام آزمون",
+      "رابط کاربری ساده و کاربردی",
+      "طراحی ریسپانسیو (موبایل و دسکتاپ)",
+    ],
+    coverImage: "/quiz/img.jpeg",
+    images: [
+      { src: "/quiz/img.jpeg", title: "صفحه اصلی آزمون" },
+      { src: "/quiz/result.jpeg", title: "نتیجه ی آزمون" },
+      { src: "/quiz/wrong.jpeg", title: "جواب اشتباه" },
+      { src: "/quiz/correct.jpeg", title: "جوتب درست" },
+      { src: "/quiz/mobile.jpeg", title: "سایز موبایل" },
+    ],
+  },
 ];
 
 export function getProjectById(id: number): Project | undefined {
