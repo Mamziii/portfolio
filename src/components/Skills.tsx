@@ -1,21 +1,21 @@
 const skills = [
   {
-    category: 'Frontend',
-    items: ['React', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3'],
+    category: "Frontend",
+    items: ["React", "TypeScript", "NextJs", "JavaScript", "HTML5", "CSS3"],
   },
   {
-    category: 'Styling',
-    items: ['Tailwind CSS', 'Responsive Design', 'CSS Modules'],
+    category: "Styling",
+    items: ["Tailwind CSS", "Responsive Design", "CSS Modules"],
   },
   {
-    category: 'Tools & Libraries',
-    items: ['React Query', 'React Hook Form', 'Axios', 'Vite'],
+    category: "Tools & Libraries",
+    items: ["React Query", "React Hook Form", "Axios", "Vite"],
   },
   {
-    category: 'Other',
-    items: ['Git', 'REST API',],
+    category: "Other",
+    items: ["Git", "REST API"],
   },
-]
+];
 
 export default function Skills() {
   return (
@@ -59,5 +59,5 @@ export default function Skills() {
         </div>
       </div>
     </section>
-  )
+  );
 }
