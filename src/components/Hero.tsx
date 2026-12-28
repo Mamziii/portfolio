@@ -44,7 +44,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="/resume-farsi.pdf"
+                href="/farsi.pdf"
                 download
                 className="inline-flex items-center justify-center px-8 py-3 rounded-full border border-border bg-card hover:border-accent/50 text-foreground font-medium transition-colors"
               >
@@ -92,7 +92,7 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* عکس پروفایل */}
+          {/* profile image */}
           <div className="shrink-0">
             <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96">
               <img
