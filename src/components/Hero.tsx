@@ -24,7 +24,7 @@ export default function Hero() {
 
             <p className="text-muted text-lg leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
               توسعه‌دهنده فرانت‌اند با تمرکز روی ساخت رابط‌های کاربری مدرن، سریع
-              و کاربرپسند با React و TypeScript.
+              و کاربرپسند با React و TypeScript و Next js.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-10 justify-center lg:justify-start">

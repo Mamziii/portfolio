@@ -19,7 +19,7 @@ export default function About() {
             من{" "}
             <span className="text-foreground font-medium">محمدرضا کاویانی</span>{" "}
             هستم، Frontend Developer با تمرکز روی ساخت رابط‌های کاربری مدرن، سریع
-            و کاربرپسند با React و TypeScript.
+            و کاربرپسند با React و TypeScript و Next js.
           </p>
 
           <p className="text-muted text-lg leading-relaxed mb-6">
